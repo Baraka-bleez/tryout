@@ -1,0 +1,10 @@
+h2{
+    font-weight: 1000;
+    font-style: italic;
+    display: inline-block;
+    background-image: url("firebaby.gif");
+    background-position: bottom center;
+    background-size: 100% 300%;
+    background-clip: text;
+    color: transparent;
+}
